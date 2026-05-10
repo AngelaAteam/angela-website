@@ -72,6 +72,15 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Working photo strip */}
+      <div style={{ height: '40vh', overflow: 'hidden' }}>
+        <img
+          src="/working.jpeg"
+          alt="Angela Bauer at work"
+          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%' }}
+        />
+      </div>
+
       {/* Social Proof */}
       <section style={{
         padding: '2rem 3rem',
@@ -170,13 +179,12 @@ export default function Home() {
               and want to move from talk to action.
             </p>
           </div>
-          <div style={{
-            background: '#E0F2F1',
-            aspectRatio: '3/4',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            color: '#999', fontSize: '0.8rem', letterSpacing: '0.1em',
-          }}>
-            Photo coming
+          <div style={{ aspectRatio: '3/4', overflow: 'hidden' }}>
+            <img
+              src="/portrait.jpeg"
+              alt="Angela Bauer"
+              style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' }}
+            />
           </div>
         </div>
       </section>
@@ -262,13 +270,12 @@ export default function Home() {
       {/* Beyond Business */}
       <section style={{ padding: '8rem 3rem', background: '#E0F2F1' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '6rem', alignItems: 'center' }}>
-          <div style={{
-            background: '#fff',
-            aspectRatio: '4/3',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            color: '#999', fontSize: '0.8rem', letterSpacing: '0.1em',
-          }}>
-            Photo coming
+          <div style={{ aspectRatio: '4/3', overflow: 'hidden' }}>
+            <img
+              src="/sport.jpg"
+              alt="Angela Bauer — Yoga & Marathon"
+              style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' }}
+            />
           </div>
           <div>
             <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '1rem' }}>
