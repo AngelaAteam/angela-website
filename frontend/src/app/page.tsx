@@ -15,8 +15,8 @@ export default function Home() {
         </span>
         <div style={{ display: 'flex', gap: '2.5rem', fontSize: '0.8rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
           <a href="#consulting" style={{ color: '#0A0A0A', textDecoration: 'none' }}>Consulting</a>
-          <a href="#about" style={{ color: '#0A0A0A', textDecoration: 'none' }}>Über mich</a>
-          <a href="#contact" style={{ color: '#0A0A0A', textDecoration: 'none' }}>Kontakt</a>
+          <a href="#about" style={{ color: '#0A0A0A', textDecoration: 'none' }}>About</a>
+          <a href="#contact" style={{ color: '#0A0A0A', textDecoration: 'none' }}>Contact</a>
         </div>
       </nav>
 
@@ -41,17 +41,17 @@ export default function Home() {
             fontWeight: 300, lineHeight: 1.05,
             color: '#0A0A0A', marginBottom: '2rem',
           }}>
-            Reingehen.<br />
-            Verstehen.<br />
-            <em style={{ color: '#00796B' }}>Größer machen.</em>
+            Go in.<br />
+            Understand.<br />
+            <em style={{ color: '#00796B' }}>Scale it.</em>
           </h1>
           <p style={{
             fontSize: '1.1rem', fontWeight: 300, lineHeight: 1.7,
             color: '#444', maxWidth: '540px', marginBottom: '3rem',
           }}>
-            Ich analysiere wie KI konkret in Ihre Prozesse passt — und entwickle
-            maßgeschneiderte Empfehlungen, die sich umsetzen lassen.
-            Kein Buzzword-Bingo. Kein Copy-Paste-Framework.
+            I analyse how AI fits into your specific processes — and develop
+            tailored recommendations you can actually act on.
+            No buzzword bingo. No copy-paste frameworks.
           </p>
           <a href="#contact" style={{
             display: 'inline-block',
@@ -60,7 +60,7 @@ export default function Home() {
             textDecoration: 'none', fontSize: '0.8rem',
             letterSpacing: '0.15em', textTransform: 'uppercase',
           }}>
-            Gespräch vereinbaren
+            Let&apos;s talk
           </a>
         </div>
         <div style={{
@@ -79,7 +79,7 @@ export default function Home() {
         display: 'flex', alignItems: 'center', gap: '2rem', flexWrap: 'wrap',
       }}>
         <span style={{ fontSize: '0.7rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: '#999', whiteSpace: 'nowrap' }}>
-          Erfahrung aus
+          Experience from
         </span>
         <div style={{ display: 'flex', gap: '3rem', flexWrap: 'wrap', alignItems: 'center' }}>
           {['Amazon · Audible', 'Compado', 'Daylista', 'Taxfix', 'DocMorris', 'Bundestag'].map(name => (
@@ -94,7 +94,7 @@ export default function Home() {
       <section id="consulting" style={{ padding: '8rem 3rem' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '1rem' }}>
-            Was ich anbiete
+            What I offer
           </p>
           <h2 style={{
             fontFamily: 'Cormorant Garamond, serif',
@@ -107,18 +107,18 @@ export default function Home() {
             {[
               {
                 nr: '01',
-                title: 'Prozessanalyse',
-                text: 'Ich schaue mir an, wie Ihr Unternehmen heute arbeitet — und zeige konkret, wo KI echten Unterschied macht. Keine generischen Use Cases, sondern was für Sie und Ihren Kontext passt.',
+                title: 'Process Analysis',
+                text: 'I look at how your organisation actually works today — and identify exactly where AI creates real leverage. No generic use cases. Only what fits your context.',
               },
               {
                 nr: '02',
-                title: 'Maßgeschneiderte Empfehlungen',
-                text: 'Auf Basis der Analyse entwickle ich klare Handlungsempfehlungen: Welche Tools, welche Reihenfolge, welcher Aufwand — und was Sie davon realistisch erwarten können.',
+                title: 'Tailored Recommendations',
+                text: 'Based on the analysis, I develop clear, actionable recommendations: which tools, in what order, at what cost — and what you can realistically expect.',
               },
               {
                 nr: '03',
-                title: 'Team & Führung',
-                text: 'KI-Einführung scheitert selten an der Technologie. Ich begleite Gründer und Führungsteams dabei, ihre Organisationen auf Veränderung vorzubereiten und Menschen mitzunehmen.',
+                title: 'Teams & Leadership',
+                text: 'AI adoption rarely fails because of technology. I help founders and leadership teams prepare their organisations for change — and bring people along.',
               },
             ].map(item => (
               <div key={item.nr} style={{ borderTop: '1px solid #e0e0e0', paddingTop: '2rem' }}>
@@ -139,37 +139,35 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Über mich */}
+      {/* About */}
       <section id="about" style={{ padding: '8rem 3rem', background: '#F7F7F7' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '6rem', alignItems: 'center' }}>
           <div>
             <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '1rem' }}>
-              Über mich
+              About
             </p>
             <h2 style={{
               fontFamily: 'Cormorant Garamond, serif',
               fontSize: 'clamp(2.5rem, 4vw, 3.5rem)',
               fontWeight: 300, lineHeight: 1.15, marginBottom: '2rem',
             }}>
-              Kein vorgezeichneter<br />
-              <em>Weg. Nur Ergebnisse.</em>
+              No prescribed path.<br />
+              <em>Just results.</em>
             </h2>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', marginBottom: '1.5rem', fontWeight: 300 }}>
-              Ich habe mit 16 die Schule verlassen und mir alles selbst erarbeitet —
-              über Stationen in Kanada, Paraguay, Argentinien und der Schweiz bis zu
-              Amazon und Audible, wo ich sieben Jahre lang digitale Kanäle aufgebaut
-              und international skaliert habe.
+              I left school at 16 and built everything myself — through stints in Canada,
+              Paraguay, Argentina and Switzerland, all the way to Amazon and Audible,
+              where I spent seven years building and scaling digital channels internationally.
             </p>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', marginBottom: '1.5rem', fontWeight: 300 }}>
-              Als Chief Revenue Officer bei Compado habe ich Revenue-Strukturen
-              aufgebaut und als Co-Founderin von Daylista ein eigenes Unternehmen
-              von Grund auf entwickelt. Mein Antrieb ist derselbe geblieben:
-              reingehen, verstehen wie es läuft — und größer machen.
+              As Chief Revenue Officer at Compado I built revenue structures from scratch.
+              As Co-Founder of Daylista I built a company from the ground up.
+              The drive has always been the same: go in, understand how it works — and make it bigger.
             </p>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', fontWeight: 300 }}>
-              Heute kombiniere ich diese operative Erfahrung mit KI — für
-              Gründer, Corporate-Teams und Institutionen, die das Thema
-              ernstnehmen und konkret angehen wollen.
+              Today I combine that operational experience with AI — for founders,
+              corporate teams and institutions that are serious about it
+              and want to move from talk to action.
             </p>
           </div>
           <div style={{
@@ -178,16 +176,16 @@ export default function Home() {
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             color: '#999', fontSize: '0.8rem', letterSpacing: '0.1em',
           }}>
-            Foto folgt
+            Photo coming
           </div>
         </div>
       </section>
 
-      {/* Referenzen */}
+      {/* Quotes */}
       <section style={{ padding: '8rem 3rem', background: '#0A0A0A' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto' }}>
           <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '5rem', textAlign: 'center' }}>
-            Was andere sagen
+            What others say
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '5rem' }}>
             <div>
@@ -205,7 +203,7 @@ export default function Home() {
                 <div style={{ width: '1px', height: '2rem', background: '#00796B' }} />
                 <div>
                   <p style={{ color: '#fff', fontSize: '0.9rem', fontWeight: 400 }}>Verena Hubertz</p>
-                  <p style={{ color: '#666', fontSize: '0.8rem', fontWeight: 300 }}>MdB, Mitglied des Bundestages</p>
+                  <p style={{ color: '#666', fontSize: '0.8rem', fontWeight: 300 }}>Member of the German Bundestag</p>
                 </div>
               </div>
             </div>
@@ -216,8 +214,8 @@ export default function Home() {
                 fontWeight: 300, lineHeight: 1.6,
                 color: '#fff', fontStyle: 'italic', marginBottom: '2rem',
               }}>
-                &ldquo;Angela was a tremendous asset to the Audible US team. From day one, Angela integrated quickly and seamlessly
-                as if she had been a part of it for years, not days and months. Her ability to analyze the mobile marketing
+                &ldquo;Angela was a tremendous asset to the Audible US team. From day one, she integrated quickly and seamlessly
+                as if she had been a part of it for years, not days and months. Her ability to analyse the mobile marketing
                 space and take actions on tracking infrastructure led to improved efficiency and growth in user acquisition.&rdquo;
               </p>
               <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
@@ -238,7 +236,7 @@ export default function Home() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '6rem', alignItems: 'start' }}>
             <div>
               <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '1rem' }}>
-                Projekt
+                Venture
               </p>
               <h2 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 300 }}>
                 Daylista
@@ -246,8 +244,9 @@ export default function Home() {
             </div>
             <div>
               <p style={{ fontSize: '1rem', lineHeight: 1.8, color: '#444', fontWeight: 300, marginBottom: '1.5rem' }}>
-                Als Co-Founderin von Daylista habe ich ein D2C Women&apos;s Health Unternehmen
-                von Grund auf aufgebaut — von der Produktidee bis zum skalierten Brand.
+                As Co-Founder of Daylista I built a D2C women&apos;s health company from scratch —
+                from product concept to a scaled brand. Responsible for marketing, brand,
+                P&amp;L and the digital assessment tool that guides women through their health journey.
               </p>
               <a href="https://daylista.com" target="_blank" rel="noopener noreferrer" style={{
                 fontSize: '0.75rem', letterSpacing: '0.15em', textTransform: 'uppercase',
@@ -260,7 +259,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Yoga */}
+      {/* Beyond Business */}
       <section style={{ padding: '8rem 3rem', background: '#E0F2F1' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '6rem', alignItems: 'center' }}>
           <div style={{
@@ -269,38 +268,38 @@ export default function Home() {
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             color: '#999', fontSize: '0.8rem', letterSpacing: '0.1em',
           }}>
-            Foto folgt
+            Photo coming
           </div>
           <div>
             <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '1rem' }}>
-              Mehr als Business
+              Beyond business
             </p>
             <h2 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 'clamp(2.5rem, 4vw, 3.5rem)', fontWeight: 300, marginBottom: '1.5rem' }}>
-              <em>Yoga & Marathon.</em>
+              <em>Yoga &amp; Marathon.</em>
             </h2>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', fontWeight: 300 }}>
-              Ich bin ausgebildete Yoga-Lehrerin und Marathonläuferin.
-              Ausdauer ist für mich keine Metapher — sie ist eine Eigenschaft,
-              die ich im Sport genauso trainiere wie im Beruf.
-              Klarer Kopf, langer Atem, konsequente Ausführung.
+              I am a certified yoga teacher and marathon runner.
+              Endurance is not a metaphor for me — it is something I train
+              in sport just as much as in work.
+              Clear head, long game, consistent execution.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Kontakt */}
+      {/* Contact */}
       <section id="contact" style={{ padding: '8rem 3rem' }}>
         <div style={{ maxWidth: '600px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '1rem' }}>
-            Kontakt
+            Contact
           </p>
           <h2 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 'clamp(2.5rem, 5vw, 4rem)', fontWeight: 300, marginBottom: '1.5rem', lineHeight: 1.1 }}>
-            Reden wir.
+            Let&apos;s talk.
           </h2>
-          <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#555', marginBottom: '3rem', fontWeight: 300, maxWidth: '460px', margin: '0 auto 3rem' }}>
-            Ob Sie wissen wollen wo KI bei Ihnen ansetzt, ob Sie ein konkretes
-            Projekt haben oder einfach eine zweite Meinung brauchen —
-            ich bin direkt erreichbar.
+          <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#555', fontWeight: 300, maxWidth: '460px', margin: '0 auto 3rem' }}>
+            Whether you want to know where AI creates leverage for you,
+            have a concrete project, or just need a second opinion —
+            I am directly reachable.
           </p>
           <a href="mailto:angela@ateam.berlin" style={{
             display: 'inline-block', padding: '1rem 2.5rem',

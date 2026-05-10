@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Angela Bauer — AI Consultant",
-  description: "Angela Bauer ist AI Consultant in Berlin. 16 Jahre Digital Business. Strategische KI-Beratung für Unternehmen.",
+  description: "Angela Bauer is an AI Consultant based in Berlin. 16 years of digital business. Tailored AI strategy for founders and corporate teams.",
 };
 
 export default function RootLayout({
@@ -12,7 +12,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="de">
+    <html lang="en">
       <body>{children}</body>
     </html>
   );
