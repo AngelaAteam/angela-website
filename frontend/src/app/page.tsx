@@ -95,18 +95,23 @@ export default function Home() {
             { file: 'Audible_Logo.png', alt: 'Audible', height: 28 },
             { file: 'Compado_Logo.png', alt: 'Compado', height: 24 },
             { file: 'Taxfix_Logo.png', alt: 'Taxfix', height: 24 },
+            { file: 'DocMorris_Logo.jpeg', alt: 'DocMorris', height: 26 },
             { file: 'Bundestag.png', alt: 'Bundestag', height: 32 },
             { file: 'Kitchenstories_Logo.png', alt: 'Kitchen Stories', height: 24 },
             { file: 'Awin_Logo.png', alt: 'Awin', height: 24 },
             { file: 'Coke_Logo.png', alt: 'Coca-Cola', height: 36 },
             { file: 'Adikteev_Logo.jpeg', alt: 'Adikteev', height: 22 },
           ].map(item => (
-            <img
-              key={item.alt}
-              src={`/${item.file}`}
-              alt={item.alt}
-              style={{ height: item.height, width: 'auto', objectFit: 'contain', filter: 'grayscale(100%)', opacity: 0.6 }}
-            />
+            <div key={item.alt} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.4rem' }}>
+              <img
+                src={`/${item.file}`}
+                alt={item.alt}
+                style={{ height: item.height, width: 'auto', objectFit: 'contain', filter: 'grayscale(100%)', opacity: 0.55 }}
+              />
+              <span style={{ fontSize: '0.6rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#bbb' }}>
+                {item.alt}
+              </span>
+            </div>
           ))}
         </div>
       </section>
