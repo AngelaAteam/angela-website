@@ -46,12 +46,25 @@ export default function Home() {
             <em style={{ color: '#00796B' }}>Scale it.</em>
           </h1>
           <p style={{
-            fontSize: '1.1rem', fontWeight: 300, lineHeight: 1.7,
-            color: '#444', maxWidth: '540px', marginBottom: '3rem',
+            fontSize: '1.05rem', fontWeight: 300, lineHeight: 1.8,
+            color: '#444', maxWidth: '580px', marginBottom: '1rem',
           }}>
-            I analyse how AI fits into your specific processes — and develop
-            tailored recommendations you can actually act on.
-            No buzzword bingo. No copy-paste frameworks.
+            Want to move faster, but the current setup won&apos;t let you?
+          </p>
+          <p style={{
+            fontSize: '1.05rem', fontWeight: 300, lineHeight: 1.8,
+            color: '#555', maxWidth: '580px', marginBottom: '1rem',
+          }}>
+            Too busy? Team stuck in day-to-day business? The relevant knowledge is missing?
+            You need a nudge to tap into the AI productivity gain?
+          </p>
+          <p style={{
+            fontSize: '1.05rem', fontWeight: 300, lineHeight: 1.8,
+            color: '#555', maxWidth: '580px', marginBottom: '3rem',
+          }}>
+            That&apos;s when I come in. Together with your team — in workshops, hands-on, or on site —
+            I analyse what&apos;s going on and develop a clear path forward. Goal: get to results faster.
+            AI is a massive lever. But people still work together — so let&apos;s figure out the best setup and make it happen.
           </p>
           <a href="#contact" style={{
             display: 'inline-block',
@@ -85,38 +98,41 @@ export default function Home() {
       <section style={{
         padding: '2.5rem 3rem',
         borderTop: '1px solid #f0f0f0', borderBottom: '1px solid #f0f0f0',
-        display: 'flex', alignItems: 'center', gap: '3rem', flexWrap: 'wrap',
       }}>
-        <span style={{ fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#bbb', whiteSpace: 'nowrap' }}>
-          Experience from
-        </span>
-        <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
-          {[
-            { file: 'Audible_Logo.png', alt: 'Audible', height: 28 },
-            { file: 'Compado_Logo.png', alt: 'Compado', height: 24 },
-            { file: 'Taxfix_Logo.png', alt: 'Taxfix', height: 24 },
-            { file: 'DocMorris_Logo.jpeg', alt: 'DocMorris', height: 26 },
-            { file: 'Bundestag.png', alt: 'Bundestag', height: 32 },
-            { file: 'Kitchenstories_Logo.png', alt: 'Kitchen Stories', height: 24 },
-            { file: 'Awin_Logo.png', alt: 'Awin', height: 24 },
-            { file: 'Coke_Logo.png', alt: 'Coca-Cola', height: 36 },
-            { file: 'Adikteev_Logo.jpeg', alt: 'Adikteev', height: 22 },
-          ].map(item => (
-            <div key={item.alt} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.4rem' }}>
-              <img
-                src={`/${item.file}`}
-                alt={item.alt}
-                style={{ height: item.height, width: 'auto', objectFit: 'contain', filter: 'grayscale(100%)', opacity: 0.55 }}
-              />
-              <span style={{ fontSize: '0.6rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#bbb' }}>
-                {item.alt}
-              </span>
-            </div>
-          ))}
+        <div style={{ display: 'flex', alignItems: 'flex-start', gap: '3rem', flexWrap: 'wrap' }}>
+          <span style={{ fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#bbb', whiteSpace: 'nowrap', paddingTop: '0.5rem' }}>
+            Experience from
+          </span>
+          <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'flex-start' }}>
+            {[
+              { file: 'Audible_Logo.png', alt: 'Audible', height: 28 },
+              { file: 'Compado_Logo.png', alt: 'Compado', height: 24 },
+              { file: 'Taxfix_Logo.png', alt: 'Taxfix', height: 24 },
+              { file: 'DocMorris_Logo.jpeg', alt: 'DocMorris', height: 26 },
+              { file: 'Bundestag.png', alt: 'Bundestag', height: 32 },
+              { file: 'Kitchenstories_Logo.png', alt: 'Kitchen Stories', height: 24 },
+              { file: 'Awin_Logo.png', alt: 'Awin', height: 24 },
+              { file: 'Coke_Logo.png', alt: 'Coca-Cola', height: 36 },
+              { file: 'Adikteev_Logo.jpeg', alt: 'Adikteev', height: 22 },
+            ].map(item => (
+              <div key={item.alt} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem', width: '70px' }}>
+                <div style={{ height: '36px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <img
+                    src={`/${item.file}`}
+                    alt={item.alt}
+                    style={{ maxHeight: item.height, maxWidth: '70px', width: 'auto', objectFit: 'contain', filter: 'grayscale(100%)', opacity: 0.55 }}
+                  />
+                </div>
+                <span style={{ fontSize: '0.6rem', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#bbb', textAlign: 'center', lineHeight: 1.3 }}>
+                  {item.alt}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
-      {/* AI Consulting */}
+      {/* Consulting */}
       <section id="consulting" style={{ padding: '8rem 3rem' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <p style={{ fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#00796B', marginBottom: '1rem' }}>
@@ -125,26 +141,34 @@ export default function Home() {
           <h2 style={{
             fontFamily: 'Cormorant Garamond, serif',
             fontSize: 'clamp(2.5rem, 5vw, 4.5rem)',
-            fontWeight: 300, marginBottom: '5rem', lineHeight: 1.1,
+            fontWeight: 300, marginBottom: '1.5rem', lineHeight: 1.1,
           }}>
-            AI Consulting
+            The same process —
           </h2>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '3rem' }}>
+          <p style={{ fontSize: '1rem', color: '#555', fontWeight: 300, marginBottom: '5rem', maxWidth: '600px', lineHeight: 1.7 }}>
+            across Marketing, Sales, Operations, and AI Automation.
+          </p>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '3rem' }}>
             {[
               {
                 nr: '01',
-                title: 'Process Analysis',
-                text: 'I look at how your organisation actually works today — and identify exactly where AI creates real leverage. No generic use cases. Only what fits your context.',
+                title: 'Analysis',
+                text: 'I look at how your organisation actually works today. What\'s running well, where things stall, where there\'s leverage. No generic frameworks — only what fits your specific context.',
               },
               {
                 nr: '02',
                 title: 'Tailored Recommendations',
-                text: 'Based on the analysis, I develop clear, actionable recommendations: which tools, in what order, at what cost — and what you can realistically expect.',
+                text: 'Based on the analysis, I develop clear, actionable recommendations: what to do, in what order, at what cost — and what you can realistically expect.',
               },
               {
                 nr: '03',
+                title: 'Execution',
+                text: 'I don\'t stop at recommendations. I work with your team to apply them — and take an active role in implementation when that\'s what you need.',
+              },
+              {
+                nr: '04',
                 title: 'Teams & Leadership',
-                text: 'AI adoption rarely fails because of technology. I help founders and leadership teams prepare their organisations for change — and bring people along.',
+                text: 'Change rarely fails because of strategy or tools. It fails because people aren\'t brought along. I help leaders prepare their organisations and keep teams aligned throughout.',
               },
             ].map(item => (
               <div key={item.nr} style={{ borderTop: '1px solid #e0e0e0', paddingTop: '2rem' }}>
@@ -181,19 +205,26 @@ export default function Home() {
               <em>Just results.</em>
             </h2>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', marginBottom: '1.5rem', fontWeight: 300 }}>
-              I left school at 16 and built everything myself — through stints in Canada,
-              Paraguay, Argentina and Switzerland, all the way to Amazon and Audible,
-              where I spent seven years building and scaling digital channels internationally.
+              You know your business. What you might need is an outside perspective and the capacity
+              to act on it. I work with your team to sharpen the levers — and deliver value where it counts,
+              whether that&apos;s reducing CACs, growing your funnel, or building the structure that makes your team work.
             </p>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', marginBottom: '1.5rem', fontWeight: 300 }}>
-              As Chief Revenue Officer at Compado I built revenue structures from scratch.
-              As Co-Founder of Daylista I built a company from the ground up.
-              The drive has always been the same: go in, understand how it works — and make it bigger.
+              I worked my way up from marketing manager into top positions across account management, sales,
+              and marketing. Seven years at Amazon and Audible, building and scaling digital channels internationally —
+              from the German market to leading mobile marketing across global teams, including an international
+              assignment in New York.
+            </p>
+            <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', marginBottom: '1.5rem', fontWeight: 300 }}>
+              As Chief Revenue Officer at Compado, I built the revenue structure from scratch in a global,
+              remote-first company. As Co-Founder of Daylista, I built a company from the ground up.
+              As a strategic advisor, I&apos;ve worked with scale-ups like Taxfix and DocMorris, and with
+              members of the German Bundestag.
             </p>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', fontWeight: 300 }}>
-              Today I combine that operational experience with AI — for founders,
-              corporate teams and institutions that are serious about it
-              and want to move from talk to action.
+              International environments shaped how I work — from Canada, Paraguay, Argentina and Switzerland
+              to Berlin and New York. The drive has always been the same: come in, understand how it works,
+              and make it bigger.
             </p>
           </div>
           <div style={{ aspectRatio: '3/4', overflow: 'hidden' }}>
@@ -290,9 +321,9 @@ export default function Home() {
             </div>
             <div>
               <p style={{ fontSize: '1rem', lineHeight: 1.8, color: '#444', fontWeight: 300, marginBottom: '1.5rem' }}>
-                As Co-Founder of Daylista I built a D2C women&apos;s health company from scratch —
-                from product concept to a scaled brand. Responsible for marketing, brand,
-                P&amp;L and the digital assessment tool that guides women through their health journey.
+                As Co-Founder of Daylista, we built a D2C women&apos;s health company from scratch on an AI-first setup —
+                from product concept to brand. My focus: marketing, brand, P&amp;L, and the digital assessment tool
+                that guides women through their health journey.
               </p>
               <a href="https://daylista.com" target="_blank" rel="noopener noreferrer" style={{
                 fontSize: '0.75rem', letterSpacing: '0.15em', textTransform: 'uppercase',
@@ -308,11 +339,11 @@ export default function Home() {
       {/* Beyond Business */}
       <section style={{ padding: '8rem 3rem', background: '#E0F2F1' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '6rem', alignItems: 'center' }}>
-          <div style={{ aspectRatio: '4/3', overflow: 'hidden' }}>
+          <div style={{ background: '#fff', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <img
               src="/sport.jpg"
               alt="Angela Bauer — Yoga & Marathon"
-              style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' }}
+              style={{ width: '100%', height: 'auto', objectFit: 'contain' }}
             />
           </div>
           <div>
@@ -320,13 +351,15 @@ export default function Home() {
               Beyond business
             </p>
             <h2 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 'clamp(2.5rem, 4vw, 3.5rem)', fontWeight: 300, marginBottom: '1.5rem' }}>
-              <em>Yoga &amp; Marathon.</em>
+              <em>Lift. Sweat. Smile.</em>
             </h2>
+            <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', fontWeight: 300, marginBottom: '1.5rem' }}>
+              I&apos;m a certified yoga teacher and teach occasionally at retreats. Marathon running gives me
+              structure and the kind of challenge I keep coming back to. I recently picked up calisthenics —
+              being a beginner again keeps me grounded.
+            </p>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', fontWeight: 300 }}>
-              I am a certified yoga teacher and marathon runner.
-              Endurance is not a metaphor for me — it is something I train
-              in sport just as much as in work.
-              Clear head, long game, consistent execution.
+              None of this is metaphor. It&apos;s how I train clear thinking, the long game, and consistent execution.
             </p>
           </div>
         </div>
@@ -341,10 +374,10 @@ export default function Home() {
           <h2 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 'clamp(2.5rem, 5vw, 4rem)', fontWeight: 300, marginBottom: '1.5rem', lineHeight: 1.1 }}>
             Let&apos;s talk.
           </h2>
-          <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#555', fontWeight: 300, maxWidth: '460px', margin: '0 auto 3rem' }}>
-            Whether you want to know where AI creates leverage for you,
-            have a concrete project, or just need a second opinion —
-            I am directly reachable.
+          <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#555', fontWeight: 300, maxWidth: '480px', margin: '0 auto 3rem' }}>
+            Whether you have a concrete project, need a second opinion, or want to figure out where
+            the next leverage is — I&apos;m directly reachable. I believe in bottom-up processes and
+            execution that gets you to the goal. Let&apos;s see how AI can contribute to an efficient setup.
           </p>
           <a href="mailto:angela@ateam.berlin" style={{
             display: 'inline-block', padding: '1rem 2.5rem',

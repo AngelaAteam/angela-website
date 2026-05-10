@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Wie alles zusammenhängt — angela.ateam.berlin</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, sans-serif; background: #f8f8f8; color: #1a1a1a; padding: 2rem; }
+  h1 { font-size: 1.6rem; font-weight: 600; margin-bottom: 0.5rem; }
+  .subtitle { color: #666; margin-bottom: 3rem; font-size: 0.95rem; }
+
+  .diagram {
+    display: grid;
+    grid-template-columns: 1fr 80px 1fr 80px 1fr;
+    gap: 0;
+    align-items: center;
+    margin-bottom: 4rem;
+    background: white;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+  }
+
+  .box {
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .box-mac { background: #EAF2F2; border: 2px solid #00796B; }
+  .box-github { background: #f0f0f0; border: 2px solid #555; }
+  .box-server { background: #FFF8E1; border: 2px solid #F9A825; }
+
+  .box-icon { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  .box-title { font-weight: 700; font-size: 1rem; margin-bottom: 0.25rem; }
+  .box-sub { font-size: 0.75rem; color: #666; line-height: 1.4; }
+
+  .arrow {
+    text-align: center;
+    font-size: 0.7rem;
+    color: #888;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .arrow-line { font-size: 1.5rem; color: #999; }
+  .arrow-label { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #00796B; }
+
+  .inside-server {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+    margin-bottom: 4rem;
+  }
+  .inside-server h2 { font-size: 1.1rem; margin-bottom: 1.5rem; color: #333; }
+
+  .layers {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  .layer {
+    padding: 1rem 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .layer-internet { background: #E3F2FD; border-radius: 8px 8px 0 0; border: 2px solid #64B5F6; }
+  .layer-nginx { background: #E8F5E9; border: 2px solid #66BB6A; border-top: none; }
+  .layer-nextjs { background: #FFF8E1; border: 2px solid #FFB300; border-top: none; }
+  .layer-sanity { background: #FCE4EC; border: 2px solid #F06292; border-top: none; border-radius: 0 0 8px 8px; }
+  .layer sub { font-weight: 400; font-size: 0.75rem; color: #555; display: block; margin-top: 2px; }
+
+  .layer-arrow { text-align: center; color: #aaa; font-size: 1.2rem; margin: -2px 0; position: relative; z-index: 1; }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border-left: 4px solid #ccc;
+  }
+  .card.green { border-left-color: #00796B; }
+  .card.blue { border-left-color: #1565C0; }
+  .card.orange { border-left-color: #F9A825; }
+  .card.red { border-left-color: #C62828; }
+  .card.purple { border-left-color: #6A1B9A; }
+  .card.gray { border-left-color: #555; }
+
+  .card-emoji { font-size: 1.8rem; margin-bottom: 0.5rem; }
+  .card-title { font-weight: 700; font-size: 1rem; margin-bottom: 0.5rem; }
+  .card-analogy { font-size: 0.8rem; color: #00796B; font-style: italic; margin-bottom: 0.5rem; background: #EAF2F2; padding: 0.4rem 0.6rem; border-radius: 6px; }
+  .card-text { font-size: 0.85rem; color: #444; line-height: 1.6; }
+
+  .flow {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+  }
+  .flow h2 { font-size: 1.1rem; margin-bottom: 1.5rem; }
+  .step {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    margin-bottom: 1.2rem;
+  }
+  .step-num {
+    background: #00796B;
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .step-text { font-size: 0.9rem; line-height: 1.6; color: #333; padding-top: 3px; }
+  .step-text strong { color: #00796B; }
+</style>
+</head>
+<body>
+
+<h1>Wie alles zusammenhängt</h1>
+<p class="subtitle">Eine Erklärung für angela.ateam.berlin — ohne Vorkenntnisse</p>
+
+<!-- HAUPTDIAGRAMM -->
+<div class="diagram">
+  <div class="box box-mac">
+    <div class="box-icon">💻</div>
+    <div class="box-title">Dein Mac</div>
+    <div class="box-sub">Hier entwickeln wir.<br>Hier läuft Claude Code.</div>
+  </div>
+
+  <div class="arrow">
+    <div class="arrow-line">⟶</div>
+    <div class="arrow-label">Git / Push</div>
+    <div style="font-size:0.65rem;color:#999;margin-top:2px;">SSH-Schlüssel</div>
+  </div>
+
+  <div class="box box-github">
+    <div class="box-icon">🐙</div>
+    <div class="box-title">GitHub</div>
+    <div class="box-sub">Cloud-Backup<br>des Codes.<br>Versionsgeschichte.</div>
+  </div>
+
+  <div class="arrow">
+    <div class="arrow-line">⟶</div>
+    <div class="arrow-label">Deploy</div>
+    <div style="font-size:0.65rem;color:#999;margin-top:2px;">(noch manuell)</div>
+  </div>
+
+  <div class="box box-server">
+    <div class="box-icon">🖥️</div>
+    <div class="box-title">Server</div>
+    <div class="box-sub">DigitalOcean<br>Berlin<br>64.226.91.175</div>
+  </div>
+</div>
+
+<!-- WAS IST AUF DEM SERVER -->
+<div class="inside-server">
+  <h2>🖥️ Was auf dem Server passiert — wenn jemand angela.ateam.berlin aufruft:</h2>
+  <div class="layers">
+    <div class="layer layer-internet">
+      🌍 Besucher tippt <strong>angela.ateam.berlin</strong> ein
+      <sub>DNS übersetzt die Domain in die IP 64.226.91.175</sub>
+    </div>
+    <div class="layer-arrow">↓</div>
+    <div class="layer layer-nginx">
+      <strong>Nginx</strong> — der Türsteher
+      <sub>Empfängt die Anfrage, leitet sie an Next.js weiter. Kümmert sich um HTTPS.</sub>
+    </div>
+    <div class="layer-arrow">↓</div>
+    <div class="layer layer-nextjs">
+      <strong>Next.js</strong> — die Druckmaschine
+      <sub>Baut die HTML-Seite zusammen. Holt Inhalte von Sanity.</sub>
+    </div>
+    <div class="layer-arrow">↓</div>
+    <div class="layer layer-sanity">
+      <strong>Sanity</strong> — die Redaktion (in der Cloud)
+      <sub>Liefert Texte, Bilder, Inhalte. Läuft auf Sanitys eigenen Servern.</sub>
+    </div>
+  </div>
+</div>
+
+<!-- EINZELNE BEGRIFFE -->
+<div class="cards">
+
+  <div class="card green">
+    <div class="card-emoji">🔑</div>
+    <div class="card-title">SSH-Schlüssel</div>
+    <div class="card-analogy">Wie ein Haustürschlüssel — nur digital</div>
+    <div class="card-text">Erlaubt deinem Mac, sich beim Server oder GitHub auszuweisen — ohne Passwort tippen zu müssen. Einmal eingerichtet, funktioniert es automatisch.</div>
+  </div>
+
+  <div class="card gray">
+    <div class="card-emoji">🐙</div>
+    <div class="card-title">GitHub / Git</div>
+    <div class="card-analogy">Wie Dropbox — aber für Code, mit Zeitreise</div>
+    <div class="card-text">Jede Änderung wird gespeichert mit Datum und Kommentar. Du kannst jederzeit zu einem früheren Stand zurück. GitHub ist das Online-Lager, Git ist das Tool dahinter.</div>
+  </div>
+
+  <div class="card orange">
+    <div class="card-emoji">🐧</div>
+    <div class="card-title">Ubuntu (Betriebssystem)</div>
+    <div class="card-analogy">Wie macOS — aber auf dem Server</div>
+    <div class="card-text">Der Server läuft auf Ubuntu Linux. Das ist das Betriebssystem das alle anderen Programme (Nginx, Node.js) am Laufen hält. Du siehst es nie direkt.</div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-emoji">⚡</div>
+    <div class="card-title">Node.js</div>
+    <div class="card-analogy">Wie ein Motor — Next.js ist das Auto</div>
+    <div class="card-text">Node.js ist die Laufzeitumgebung die JavaScript auf dem Server ausführt. Next.js braucht Node.js um zu funktionieren — wie ein Auto einen Motor braucht.</div>
+  </div>
+
+  <div class="card green">
+    <div class="card-emoji">🚦</div>
+    <div class="card-title">Nginx</div>
+    <div class="card-analogy">Wie ein Türsteher im Club</div>
+    <div class="card-text">Nginx empfängt alle Besucher die auf angela.ateam.berlin gehen, prüft ob HTTPS aktiv ist, und schickt sie dann an Next.js weiter. Läuft im Hintergrund, immer aktiv.</div>
+  </div>
+
+  <div class="card red">
+    <div class="card-emoji">🎨</div>
+    <div class="card-title">Next.js</div>
+    <div class="card-analogy">Wie eine Druckmaschine für die Website</div>
+    <div class="card-text">Next.js nimmt deinen Code und deine Inhalte aus Sanity und baut daraus die fertige Website — für jeden Besucher, in Millisekunden. Das ist dein Frontend.</div>
+  </div>
+
+  <div class="card purple">
+    <div class="card-emoji">✍️</div>
+    <div class="card-title">Sanity</div>
+    <div class="card-analogy">Wie ein digitales Redaktionsbüro</div>
+    <div class="card-text">Hier pflegst du Texte, Bilder und Inhalte — ohne Code. Sanity läuft in der Cloud (auf Sanitys Servern), Next.js holt sich die Inhalte von dort.</div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-emoji">🌐</div>
+    <div class="card-title">DNS</div>
+    <div class="card-analogy">Wie ein Telefonbuch für das Internet</div>
+    <div class="card-text">"angela.ateam.berlin" ist ein Name den Menschen lesen können. DNS übersetzt ihn in die Zahl 64.226.91.175 die der Computer versteht — wie eine Adresse in Koordinaten.</div>
+  </div>
+
+</div>
+
+<!-- ABLAUF EINER ÄNDERUNG -->
+<div class="flow">
+  <h2>🔄 Was passiert wenn wir eine Änderung machen?</h2>
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-text">Wir ändern Code auf <strong>deinem Mac</strong> (z.B. einen Text auf der Seite)</div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-text"><strong>Git</strong> merkt sich die Änderung mit einem Kommentar ("Kontakttext angepasst")</div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-text"><strong>git push</strong> schickt die Änderung zu <strong>GitHub</strong> in die Cloud — sicher gespeichert</div>
+  </div>
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-text">Später: GitHub schickt es automatisch zum <strong>Server</strong> (das richten wir noch ein)</div>
+  </div>
+  <div class="step">
+    <div class="step-num">5</div>
+    <div class="step-text"><strong>Next.js</strong> baut die Seite neu — Besucher sehen sofort die aktualisierte Version</div>
+  </div>
+</div>
+
+</body>
+</html>
