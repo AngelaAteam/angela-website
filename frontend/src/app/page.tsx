@@ -24,7 +24,7 @@ export default function Home() {
       <section style={{
         minHeight: '100vh',
         display: 'flex', flexDirection: 'column', justifyContent: 'flex-end',
-        padding: '0 3rem 5rem',
+        padding: '8rem 3rem 5rem',
         background: 'linear-gradient(160deg, #E0F2F1 0%, #ffffff 60%)',
         position: 'relative',
       }}>
@@ -33,7 +33,7 @@ export default function Home() {
             fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase',
             color: '#00796B', marginBottom: '1.5rem', fontWeight: 400,
           }}>
-            AI Consultant · Berlin
+            Growth Operations & AI — Berlin, Remote, Global
           </p>
           <h1 style={{
             fontFamily: 'Cormorant Garamond, serif',
@@ -85,12 +85,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Office photo strip */}
+      {/* Photo strip */}
       <div style={{ height: '50vh', overflow: 'hidden' }}>
         <img
-          src="/office.jpeg"
+          src="/working.jpeg"
           alt="Angela Bauer"
-          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 25%' }}
+          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 20%' }}
         />
       </div>
 
@@ -148,7 +148,7 @@ export default function Home() {
           <p style={{ fontSize: '1rem', color: '#555', fontWeight: 300, marginBottom: '5rem', maxWidth: '600px', lineHeight: 1.7 }}>
             across Marketing, Sales, Operations, and AI Automation.
           </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '3rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '3rem' }}>
             {[
               {
                 nr: '01',
@@ -351,7 +351,7 @@ export default function Home() {
               Beyond business
             </p>
             <h2 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 'clamp(2.5rem, 4vw, 3.5rem)', fontWeight: 300, marginBottom: '1.5rem' }}>
-              <em>Lift. Sweat. Smile.</em>
+              <em>Lift. Sweat. Smile. Repeat.</em>
             </h2>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#444', fontWeight: 300, marginBottom: '1.5rem' }}>
               I&apos;m a certified yoga teacher and teach occasionally at retreats. Marathon running gives me
