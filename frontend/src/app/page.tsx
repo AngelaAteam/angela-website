@@ -72,29 +72,43 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Working photo strip */}
-      <div style={{ height: '40vh', overflow: 'hidden' }}>
+      {/* Office photo strip */}
+      <div style={{ height: '50vh', overflow: 'hidden' }}>
         <img
-          src="/working.jpeg"
-          alt="Angela Bauer at work"
-          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%' }}
+          src="/office.jpeg"
+          alt="Angela Bauer"
+          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 40%' }}
         />
       </div>
 
       {/* Social Proof */}
       <section style={{
-        padding: '2rem 3rem',
+        padding: '2.5rem 3rem',
         borderTop: '1px solid #f0f0f0', borderBottom: '1px solid #f0f0f0',
-        display: 'flex', alignItems: 'center', gap: '2rem', flexWrap: 'wrap',
+        display: 'flex', alignItems: 'center', gap: '3rem', flexWrap: 'wrap',
       }}>
-        <span style={{ fontSize: '0.7rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: '#999', whiteSpace: 'nowrap' }}>
+        <span style={{ fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#bbb', whiteSpace: 'nowrap' }}>
           Experience from
         </span>
         <div style={{ display: 'flex', gap: '3rem', flexWrap: 'wrap', alignItems: 'center' }}>
-          {['Amazon · Audible', 'Compado', 'Daylista', 'Taxfix', 'DocMorris', 'Bundestag'].map(name => (
-            <span key={name} style={{ fontSize: '0.85rem', fontWeight: 400, color: '#555', letterSpacing: '0.05em' }}>
-              {name}
-            </span>
+          {[
+            { name: 'Amazon', sub: 'Audible' },
+            { name: 'Compado', sub: null },
+            { name: 'Daylista', sub: null },
+            { name: 'Taxfix', sub: null },
+            { name: 'DocMorris', sub: null },
+            { name: 'Bundestag', sub: null },
+          ].map(item => (
+            <div key={item.name} style={{ textAlign: 'center' }}>
+              <span style={{ fontSize: '0.95rem', fontWeight: 500, color: '#333', letterSpacing: '0.03em', display: 'block' }}>
+                {item.name}
+              </span>
+              {item.sub && (
+                <span style={{ fontSize: '0.65rem', color: '#999', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                  {item.sub}
+                </span>
+              )}
+            </div>
           ))}
         </div>
       </section>
@@ -215,25 +229,46 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <div style={{ borderTop: '1px solid #222', paddingTop: '5rem' }}>
-              <p style={{
-                fontFamily: 'Cormorant Garamond, serif',
-                fontSize: 'clamp(1.2rem, 2.5vw, 1.6rem)',
-                fontWeight: 300, lineHeight: 1.6,
-                color: '#fff', fontStyle: 'italic', marginBottom: '2rem',
-              }}>
-                &ldquo;Angela was a tremendous asset to the Audible US team. From day one, she integrated quickly and seamlessly
-                as if she had been a part of it for years, not days and months. Her ability to analyse the mobile marketing
-                space and take actions on tracking infrastructure led to improved efficiency and growth in user acquisition.&rdquo;
-              </p>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-                <div style={{ width: '1px', height: '2rem', background: '#00796B' }} />
-                <div>
-                  <p style={{ color: '#fff', fontSize: '0.9rem', fontWeight: 400 }}>Brian Brassil</p>
-                  <p style={{ color: '#666', fontSize: '0.8rem', fontWeight: 300 }}>Senior Director Digital Marketing, Audible US</p>
+            {[
+              {
+                quote: "Angela was a tremendous asset to the Audible US team. From day one, she integrated quickly and seamlessly as if she had been a part of it for years, not days and months. Her ability to analyse the mobile marketing space and take actions on tracking infrastructure led to improved efficiency and growth in user acquisition.",
+                name: "Brian Brassil",
+                title: "Senior Director Digital Marketing, Audible US",
+              },
+              {
+                quote: "Angela led an internal assignment at Audible US, managing 3rd party media. By scrutinising campaign activities, she was able to drive efficiency, reducing the SAC and improving metrics. She integrates seamlessly with the broader US Marketing team and was an excellent collaborator across agency partners and internal stakeholders. She levelled up the work in the US and brought new perspective and learning to the team.",
+                name: "Danielle Smith",
+                title: "Audible US",
+              },
+              {
+                quote: "Angela's leadership was marked by her exceptional ability to drive business development and online marketing to new heights. Her strategic prowess and unwavering dedication made her an invaluable asset to our team, and her impressive track record speaks volumes about her capabilities as a leader.",
+                name: "Emanuel Hoch",
+                title: "Compado",
+              },
+              {
+                quote: "Angela was very effective at getting us to results quickly across a range of marketing obstacles — from scoping the challenges, upgrading our media planning and buying, auditing our ad tech infrastructure and reporting, to guiding us to the right hires. It is always recommended working with Angela if you need to raise your standards.",
+                name: "Alexander Beresford",
+                title: "Client",
+              },
+            ].map((item, i) => (
+              <div key={i} style={{ borderTop: '1px solid #222', paddingTop: '5rem' }}>
+                <p style={{
+                  fontFamily: 'Cormorant Garamond, serif',
+                  fontSize: 'clamp(1.2rem, 2.5vw, 1.6rem)',
+                  fontWeight: 300, lineHeight: 1.6,
+                  color: '#fff', fontStyle: 'italic', marginBottom: '2rem',
+                }}>
+                  &ldquo;{item.quote}&rdquo;
+                </p>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+                  <div style={{ width: '1px', height: '2rem', background: '#00796B' }} />
+                  <div>
+                    <p style={{ color: '#fff', fontSize: '0.9rem', fontWeight: 400 }}>{item.name}</p>
+                    <p style={{ color: '#666', fontSize: '0.8rem', fontWeight: 300 }}>{item.title}</p>
+                  </div>
                 </div>
               </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
