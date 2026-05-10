@@ -77,7 +77,7 @@ export default function Home() {
         <img
           src="/office.jpeg"
           alt="Angela Bauer"
-          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 40%' }}
+          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 25%' }}
         />
       </div>
 
@@ -90,25 +90,23 @@ export default function Home() {
         <span style={{ fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#bbb', whiteSpace: 'nowrap' }}>
           Experience from
         </span>
-        <div style={{ display: 'flex', gap: '3rem', flexWrap: 'wrap', alignItems: 'center' }}>
+        <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
           {[
-            { name: 'Amazon', sub: 'Audible' },
-            { name: 'Compado', sub: null },
-            { name: 'Daylista', sub: null },
-            { name: 'Taxfix', sub: null },
-            { name: 'DocMorris', sub: null },
-            { name: 'Bundestag', sub: null },
+            { file: 'Audible_Logo.png', alt: 'Audible', height: 28 },
+            { file: 'Compado_Logo.png', alt: 'Compado', height: 24 },
+            { file: 'Taxfix_Logo.png', alt: 'Taxfix', height: 24 },
+            { file: 'Bundestag.png', alt: 'Bundestag', height: 32 },
+            { file: 'Kitchenstories_Logo.png', alt: 'Kitchen Stories', height: 24 },
+            { file: 'Awin_Logo.png', alt: 'Awin', height: 24 },
+            { file: 'Coke_Logo.png', alt: 'Coca-Cola', height: 36 },
+            { file: 'Adikteev_Logo.jpeg', alt: 'Adikteev', height: 22 },
           ].map(item => (
-            <div key={item.name} style={{ textAlign: 'center' }}>
-              <span style={{ fontSize: '0.95rem', fontWeight: 500, color: '#333', letterSpacing: '0.03em', display: 'block' }}>
-                {item.name}
-              </span>
-              {item.sub && (
-                <span style={{ fontSize: '0.65rem', color: '#999', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                  {item.sub}
-                </span>
-              )}
-            </div>
+            <img
+              key={item.alt}
+              src={`/${item.file}`}
+              alt={item.alt}
+              style={{ height: item.height, width: 'auto', objectFit: 'contain', filter: 'grayscale(100%)', opacity: 0.6 }}
+            />
           ))}
         </div>
       </section>
